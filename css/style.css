@@ -146,6 +146,7 @@ footer {
   color: var(--navy-muted);
   font-size: 14px;
 }
+footer .disclaimer { margin: 0 0 8px; line-height: 1.5; }
 
 @media (max-width: 640px) {
   body { font-size: 17px; }
